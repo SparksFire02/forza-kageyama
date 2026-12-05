@@ -1,0 +1,4 @@
+{
+ "builds": [{ "src": "fh6_paint_studio.py", "use": "@vercel/python" }],
+  "routes": [{ "src": "/(.*)", "dest": "fh6_paint_studio.py" }]
+}

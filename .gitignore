@@ -1,5 +1,5 @@
 # Ignore everything by default so this repo stays a clean standalone backup of FH6 Paint Studio
-*
+
 
 # Allowlist: core documentation & launcher
 !.gitignore
