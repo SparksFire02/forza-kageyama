@@ -1,0 +1,32 @@
+# Ignore everything by default so this repo stays a clean standalone backup of FH6 Paint Studio
+*
+
+# Allowlist: core documentation & launcher
+!.gitignore
+!README.md
+!CHANGELOG.md
+!requirements.txt
+!Launch FH6 Paint Studio.bat
+!Launch Forza Livery Lab.bat
+!Launch Forza Design Studio.bat
+
+# Allowlist: Forza Livery Lab tool files & native shape engine
+!Tools/
+!Tools/fh6_paint_studio.py
+!Tools/fh6_desktop_app.py
+!Tools/forza_livery_lab.ico
+!Tools/forza_design_studio.ico
+!Tools/fh6_ai_bridge.py
+!Tools/fh6_fill_solver.py
+!Tools/fh6_full_catalog.py
+!Tools/build_exe.py
+!Tools/fh6_decal_converter.py
+!Tools/fh6_v4_engine.py
+!Tools/fh6_v6_optimizer.py
+!Tools/fh6_extended_shapes.json
+!Tools/studio_ui/
+!Tools/studio_ui/index.html
+
+# Allowlist: brand & README visual assets
+!assets/
+!assets/hero-banner.png
